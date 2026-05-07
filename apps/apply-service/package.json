@@ -1,0 +1,20 @@
+{
+  "name": "@job-agent/apply-service",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx nodemon src/index.ts"
+  },
+  "dependencies": {
+    "puppeteer": "^24.4.0",
+    "puppeteer-core": "*",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "dotenv": "^16.4.5",
+    "@job-agent/shared": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

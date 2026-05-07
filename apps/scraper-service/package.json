@@ -1,0 +1,23 @@
+{
+  "name": "@job-agent/scraper-service",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx nodemon src/index.ts"
+  },
+  "dependencies": {
+    "@job-agent/shared": "*",
+    "@prisma/adapter-pg": "^7.8.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.20.0",
+    "puppeteer": "^24.4.0",
+    "puppeteer-core": "*",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

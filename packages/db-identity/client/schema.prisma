@@ -1,0 +1,43 @@
+generator client {
+  provider        = "prisma-client-js"
+  output          = "./client"
+  engineType      = "library"
+  previewFeatures = ["multiSchema"]
+}
+
+datasource db {
+  provider = "postgresql"
+  schemas  = ["identity"]
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  skills       String[]
+  targetRoles  String[]
+  location     String?
+  geminiKeyEnc String?
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+
+  resumeVariants ResumeVariant[]
+
+  @@map("users")
+  @@schema("identity")
+}
+
+model ResumeVariant {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  label     String
+  tags      String[]
+  s3Key     String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("resume_variants")
+  @@schema("identity")
+}

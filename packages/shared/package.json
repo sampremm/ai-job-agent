@@ -1,0 +1,22 @@
+{
+  "name": "@job-agent/shared",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "@google/generative-ai": "^0.24.1",
+    "openai": "^6.34.0",
+    "@anthropic-ai/sdk": "^0.91.1",
+    "@temporalio/client": "^1.11.0",
+    "@temporalio/worker": "^1.11.0",
+    "@temporalio/workflow": "^1.11.0",
+    "@temporalio/activity": "^1.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

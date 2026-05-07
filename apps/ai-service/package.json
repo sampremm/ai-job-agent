@@ -1,0 +1,19 @@
+{
+  "name": "@job-agent/ai-service",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx nodemon src/index.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "openai": "^6.34.0",
+    "@anthropic-ai/sdk": "^0.91.1",
+    "dotenv": "^16.4.5",
+    "@job-agent/shared": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

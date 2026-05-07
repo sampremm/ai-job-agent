@@ -1,0 +1,17 @@
+{
+  "name": "@job-agent/matching-service",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx nodemon src/index.ts"
+  },
+  "dependencies": {
+    "@job-agent/db-vector": "*",
+    "@job-agent/shared": "*",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

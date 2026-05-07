@@ -1,0 +1,11 @@
+{
+  "name": "@job-agent/db-vector",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@prisma/client": "^7.7.0"
+  },
+  "devDependencies": {
+    "prisma": "^7.7.0"
+  }
+}

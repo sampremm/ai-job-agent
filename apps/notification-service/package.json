@@ -1,0 +1,17 @@
+{
+  "name": "@job-agent/notification-service",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "npx nodemon src/index.ts"
+  },
+  "dependencies": {
+    "node-mailjet": "^6.0.11",
+    "dotenv": "^16.4.5",
+    "@job-agent/shared": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
